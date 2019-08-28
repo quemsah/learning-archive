@@ -19,8 +19,8 @@ export class AppComponent implements OnInit {
     // и будет половина даркмод, половина нет
     $(document).ready(() => {
       // включен по умолчанию
-      enableDarkMode();
-      $("#dark-mode").click(() => enableDarkMode());
+      //enableDarkMode();
+      //$("#dark-mode").click(() => enableDarkMode());
       // боковое меню
       $(".button-collapse").sideNav();
     });

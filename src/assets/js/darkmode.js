@@ -1,4 +1,12 @@
- function enableDarkMode(event) {
+// function myTest() {
+//   alert('Welcome to custom js');
+// }
+
+// $(function() {
+//   alert('Hello, custom js');
+// });
+
+ function enableDarkMode() {
    //e.preventDefault();
    $('h4, button').not('.check').toggleClass('text-white');
    $('.list-panel a').toggleClass('dark-grey-text');
@@ -21,14 +29,14 @@
    $('.full-movie-card').removeClass('dark-card-admin');
    $('.card .actor-card').removeClass('dark-card-admin');
    $('.card .actor-card').toggleClass('white-skin navy-blue-skin');
-   //comments
+   //comments start
    $('.question-card .btn.btn-sm').toggleClass('dark-card-admin');
    $('i.far.fa-thumbs-up').removeClass('text-white');
    $('i.far.fa-thumbs-down').removeClass('text-white');
    $('i.far.fa-trash-alt').removeClass('text-white');
    //$('i.far.fa-edit').removeClass('text-white');
    $('.comment-btns a i.far.fa-edit').toggleClass('simple-gray-text');
-   //
+   //comments end
    $('.select-rating').toggleClass('text-white');
    $('.select-option').toggleClass('dark-card-admin');
    $('.form-control').removeClass('text-dark').toggleClass('text-white');
@@ -36,21 +44,21 @@
    $('.movie-bg.card i').removeClass('text-white');
    $('.form-control').toggleClass('text-white');
    $('.md-form textarea.md-textarea').toggleClass('text-white');
-
  }
- $('#dark-mode').click(function (event) {
-   enableDarkMode(event);
- });
+//  $('#dark-mode').click(function (event) {
+//    enableDarkMode(event);
+//  });
 
- //сразу
- // (function ($) {
- //   $('#dark-mode').ready(function (event) {
- //     enableDarkMode(event);
- //     console.log('Dark mode!');
- //   });
- // })(jQuery);
+//  сразу
+//  (function ($) {
+//    $('#dark-mode').ready(function (event) {
+//      enableDarkMode(event);
+//      console.log('Dark mode!');
+//    });
+//  })(jQuery);
+
  //сразу
  (function (event) {
-   enableDarkMode(event);
+  // enableDarkMode(event);
    console.log('Dark mode!');
  })();

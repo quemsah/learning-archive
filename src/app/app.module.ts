@@ -11,7 +11,7 @@ import { AppRoutingModule } from './shared/routing/app-routing.module';
 import { AppComponent } from './app.component';
 import { SignInComponent } from './components/sign-in/sign-in.component';
 import { SignUpComponent } from './components/sign-up/sign-up.component';
-import { DashboardComponent } from './components/dashboard/dashboard.component';
+import { ProfileComponent } from './components/profile/profile.component';
 import { ForgotPasswordComponent } from './components/forgot-password/forgot-password.component';
 import { VerifyEmailComponent } from './components/verify-email/verify-email.component';
 import { NavigationComponent } from './components/navigation/navigation.component';
@@ -30,7 +30,7 @@ import { AuthService } from "./shared/services/auth.service";
     AppComponent,
     SignInComponent,
     SignUpComponent,
-    DashboardComponent,
+    ProfileComponent,
     ForgotPasswordComponent,
     VerifyEmailComponent,
     NavigationComponent

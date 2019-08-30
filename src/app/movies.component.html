@@ -1,0 +1,6 @@
+<h1>Мои фильмы</h1>
+<form (ngSubmit)="onAddMovie(f)" #f="ngForm">
+  <input type="text" ngModel name="movieName" required>
+  <button type="submit">Добавить фильм</button>
+</form>
+<app-movie (movieClicked)="onRemoveMovie(movie)" *ngFor="let movie of movies" [movieName]="movie"></app-movie>

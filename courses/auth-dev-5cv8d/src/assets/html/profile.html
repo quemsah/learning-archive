@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="theme-color" content="#6dd7ff">
+  <meta name="msapplication-TileColor" content="#6dd7ff">
+  <meta name="msapplication-navbutton-color" content="#6dd7ff">
+  <meta name="apple-mobile-web-app-status-bar-style" content="#6dd7ff">
+  <title>Movies App</title>
+  <link rel="icon" sizes="192x192" href="../img/logo/logoicon192.png">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
+  <!-- Bootstrap core CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Material Design Bootstrap -->
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/custom-styles.css">
+</head>
+
+<body class="fixed-sn white-skin">
+  <!-- Main Navigation -->
+  <header>
+    <!-- Sidebar navigation -->
+    <div id="slide-out" class="side-nav sn-bg-4 fixed">
+      <ul class="custom-scrollbar">
+        <!-- Logo -->
+        <li class="logo-sn waves-effect py-3 blue-gradient">
+          <div class="text-center">
+            <a href="main.html" class="pl-0"><img src="../img/logo/logo150.png" alt="logo"></a>
+          </div>
+        </li>
+        <!-- Search Form -->
+        <li>
+          <form class="search-form" role="search">
+            <div class="md-form mt-0 waves-light">
+              <input type="text" class="form-control py-2" placeholder="Find movies...">
+            </div>
+          </form>
+        </li> <!-- Side navigation links -->
+        <li>
+          <ul class="collapsible collapsible-accordion">
+            <li>
+              <a href="main.html" class="collapsible-header waves-effect">
+                <i class="fas fa-film"></i>Movies
+              </a>
+            </li>
+            <li>
+              <a href="main.html" class="collapsible-header waves-effect">
+                <i class="far fa-eye"></i>Watch Later
+              </a>
+            </li>
+            <li>
+              <a href="main.html" class="collapsible-header waves-effect">
+                <i class="far fa-heart"></i>Favourites
+              </a>
+            </li>
+            <li>
+              <a class="collapsible-header waves-effect arrow-r">
+                <i class="fas fa-tasks"></i>Manage
+                <i class="fas fa-angle-down rotate-icon"></i>
+              </a>
+              <div class="collapsible-body">
+                <ul>
+                  <li>
+                    <a href="addMovie.html" class="waves-effect">Add movie</a>
+                  </li>
+                  <li>
+                    <a class="waves-effect">Users</a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href="about.html" class="collapsible-header waves-effect">
+                <i class="fas fa-info-circle"></i>About the project
+              </a>
+            </li>
+            <li>
+              <a href="404.html" class="collapsible-header waves-effect">
+                <i class="fas fa-exclamation-triangle"></i>404
+              </a>
+            </li>
+          </ul>
+        </li>
+        <!-- Side navigation links -->
+      </ul>
+      <div class="sidenav-bg mask-strong"></div>
+    </div>
+    <!-- Sidebar navigation -->
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg scrolling-navbar double-nav">
+      <!-- SideNav slide-out button -->
+      <div class="float-left">
+        <a href="#" data-activates="slide-out" class="button-collapse"><i class="fas fa-bars"></i></a>
+      </div>
+      <!-- Breadcrumb -->
+      <div class="breadcrumb-dn mr-auto ml-3">
+        <p>Angular Movies App</p>
+      </div>
+      <div class="d-flex"> <!--"change-mode-->
+        <div class="ml-auto mb-0 mr-3 change-mode-wrapper">
+          <button class="btn btn-outline-black btn-sm" id="dark-mode">Change theme</button>
+        </div>
+        <!-- Navbar links -->
+        <ul class="nav navbar-nav nav-flex-icons ml-auto">
+          <!-- Dropdown -->
+          <li class="nav-item">
+            <a class="nav-link waves-effect" href="mailto:quemsaurose@gmail.com"><i class="fas fa-envelope"></i> <span
+                class="clearfix d-none d-sm-inline-block">Mail us</span></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle waves-effect" href="#" id="userDropdown" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-user"></i> <span class="clearfix d-none d-sm-inline-block">Profile</span>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userDropdown">
+              <a class="dropdown-item" href="login.html">Log in</a>
+            </div>
+          </li>
+        </ul>
+        <!-- Navbar links -->
+      </div>
+    </nav>
+    <!-- Navbar -->
+  </header>
+  <!-- Main Navigation -->
+  <!-- Main layout -->
+  <main>
+    <div class="container-fluid">
+      <div class="row">
+        <!-- First column Image-->
+        <div class="col-lg-4 mb-4 mt-4">
+          <!-- Card -->
+          <div class="card profile-card card-cascade narrower">
+            <!-- Card image -->
+            <div class="view view-cascade gradient-card-header blue-gradient">
+              <h5 class="mb-0 font-weight-bold">Edit Photo</h5>
+            </div>
+            <!-- Card image -->
+            <!-- Card content -->
+            <div class="card-profile card-body card-body-cascade text-center">
+              <img src="../img/avatars/a7.jpg" alt="User Photo" class="z-depth-1 mb-3 mx-auto">
+              <p class="text-muted"><small>Avatar should be a square and .jpg</small></p>
+              <div class="row flex-center">
+                <button class="btn btn-info btn-rounded btn-sm waves-effect waves-light blue-gradient">Upload New
+                  Photo</button><br>
+                <button class="btn btn-danger btn-rounded btn-sm waves-effect waves-light">Delete</button>
+              </div>
+            </div>
+            <!-- Card content -->
+          </div>
+          <!-- Card -->
+        </div>
+        <!-- First column -->
+        <!-- Second column Info-->
+        <div class="col-lg-8 mb-4 mt-4">
+          <!-- Card -->
+          <div class="card card-cascade narrower">
+            <!-- Card image -->
+            <div class="view view-cascade gradient-card-header blue-gradient">
+              <h5 class="mb-0 font-weight-bold">Edit Account</h5>
+            </div>
+            <!-- Card image -->
+            <!-- Card content -->
+            <div class="card-body card-body-cascade text-center">
+              <!-- Edit Form -->
+              <form>
+                <!-- First row -->
+                <div class="row">
+                  <!-- First column -->
+                  <div class="col-md-6">
+                    <div class="md-form mb-0">
+                      <input type="text" id="form81" class="form-control">
+                      <label for="form81" data-error="wrong" data-success="right">E-mail address</label>
+                    </div>
+                  </div>
+                  <!-- Second column -->
+                  <div class="col-md-6">
+                    <div class="md-form mb-0">
+                      <input type="text" id="form82" class="form-control">
+                      <label for="form82" data-error="wrong" data-success="right">Name</label>
+                    </div>
+                  </div>
+                </div>
+                <!-- First row -->
+                <!-- Second row -->
+                <div class="row">
+                  <!-- First column -->
+                  <div class="col-md-6">
+                    <div class="md-form mb-0">
+                      <input type="password" id="form76" class="form-control">
+                      <label for="form76">Password</label>
+                    </div>
+                  </div>
+                  <!-- Second column -->
+                  <div class="col-md-6">
+                    <div class="md-form mb-0">
+                      <input type="password" id="form77" class="form-control">
+                      <label for="form77" data-error="wrong" data-success="right">Old password</label>
+                    </div>
+                  </div>
+                </div>
+                <!-- Second row -->
+                <!-- Third row -->
+                <div class="row">
+                  <!-- First column -->
+                  <div class="col-md-12">
+                    <div class="md-form mb-0">
+                      <textarea id="form78" class="md-textarea form-control" rows="3"></textarea>
+                      <label for="form78" class="">About me</label>
+                    </div>
+                  </div>
+                </div>
+                <!-- Third row -->
+                <!-- Fourth row -->
+                <div class="row">
+                  <div class="col-md-12 text-center my-4">
+                    <span class="waves-input-wrapper waves-effect waves-light"><input type="submit"
+                        value="Update Account" class="btn btn-info btn-rounded blue-gradient"></span>
+                  </div>
+                </div>
+                <!-- Fourth row -->
+              </form>
+              <!-- Edit Form -->
+            </div>
+            <!-- Card content -->
+          </div>
+          <!-- Card -->
+        </div>
+        <!-- Second column -->
+      </div>
+    </div>
+  </main>
+  <!-- Main layout -->
+  <!-- Footer -->
+  <footer class="page-footer pt-0 mt-5 blue-gradient-rgba">
+    <!-- Copyright -->
+    <div class="footer-copyright py-3 text-right">
+      <div class="container-fluid">
+        Copyright © 2019<a href="https://github.com/quemsah" target="_blank"> Movies App </a>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer -->
+  <!-- SCRIPTS -->
+  <!-- JQuery -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <!-- Bootstrap tooltips -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.4/umd/popper.min.js">
+  </script>
+  <!-- Bootstrap core JavaScript -->
+  <script type="text/javascript"
+    src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
+  <!-- MDB core JavaScript -->
+  <script type="text/javascript" src="../js/mdb.min.js"></script>
+  <!-- Darkmode -->
+  <script type="text/javascript" src="../js/darkmode.js"></script>
+  <!-- Initializations -->
+  <script>
+    // SideNav Initialization
+    $(".button-collapse").sideNav();
+  </script>
+</body>
+
+</html>

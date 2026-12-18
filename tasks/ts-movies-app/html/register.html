@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="theme-color" content="#6dd7ff">
+  <meta name="msapplication-TileColor" content="#6dd7ff">
+  <meta name="msapplication-navbutton-color" content="#6dd7ff">
+  <meta name="apple-mobile-web-app-status-bar-style" content="#6dd7ff">
+  <title>Movies App</title>
+  <link rel="icon" sizes="192x192" href="../img/logo/logoicon192.png">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css">
+  <!-- Bootstrap core CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Material Design Bootstrap -->
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/custom-styles.css">
+</head>
+
+<body class="fixed-sn white-skin">
+  <!-- Main Navigation -->
+  <header>
+    <!-- Sidebar navigation -->
+    <div id="slide-out" class="side-nav sn-bg-4 fixed">
+      <ul class="custom-scrollbar">
+        <!-- Logo -->
+        <li class="logo-sn waves-effect py-3 blue-gradient">
+          <div class="text-center">
+            <a href="main.html" class="pl-0"><img src="../img/logo/logo150.png" alt="logo"></a>
+          </div>
+        </li>
+        <!-- Search Form -->
+        <li>
+          <form class="search-form" role="search">
+            <div class="md-form mt-0 waves-light">
+              <input type="text" class="form-control py-2" placeholder="Find movies...">
+            </div>
+          </form>
+        </li> <!-- Side navigation links -->
+        <li>
+          <ul class="collapsible collapsible-accordion">
+            <li>
+              <a href="main.html" class="collapsible-header waves-effect">
+                <i class="fas fa-film"></i>Movies
+              </a>
+            </li>
+            <li>
+              <a href="main.html" class="collapsible-header waves-effect">
+                <i class="far fa-eye"></i>Watch Later
+              </a>
+            </li>
+            <li>
+              <a href="main.html" class="collapsible-header waves-effect">
+                <i class="far fa-heart"></i>Favourites
+              </a>
+            </li>
+            <li>
+              <a class="collapsible-header waves-effect arrow-r">
+                <i class="fas fa-tasks"></i>Manage
+                <i class="fas fa-angle-down rotate-icon"></i>
+              </a>
+              <div class="collapsible-body">
+                <ul>
+                  <li>
+                    <a href="addMovie.html" class="waves-effect">Add movie</a>
+                  </li>
+                  <li>
+                    <a class="waves-effect">Users</a>
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <a href="about.html" class="collapsible-header waves-effect">
+                <i class="fas fa-info-circle"></i>About the project
+              </a>
+            </li>
+            <li>
+              <a href="404.html" class="collapsible-header waves-effect">
+                <i class="fas fa-exclamation-triangle"></i>404
+              </a>
+            </li>
+          </ul>
+        </li>
+        <!-- Side navigation links -->
+      </ul>
+      <div class="sidenav-bg mask-strong"></div>
+    </div>
+    <!-- Sidebar navigation -->
+    <!-- Navbar -->
+    <nav class="navbar fixed-top navbar-expand-lg scrolling-navbar double-nav">
+      <!-- SideNav slide-out button -->
+      <div class="float-left">
+        <a href="#" data-activates="slide-out" class="button-collapse"><i class="fas fa-bars"></i></a>
+      </div>
+      <!-- Breadcrumb -->
+      <div class="breadcrumb-dn mr-auto ml-3">
+        <p>Angular Movies App</p>
+      </div>
+      <div class="d-flex"> <!--"change-mode-->
+        <div class="ml-auto mb-0 mr-3 change-mode-wrapper">
+          <button class="btn btn-outline-black btn-sm" id="dark-mode">Change theme</button>
+        </div>
+        <!-- Navbar links -->
+        <ul class="nav navbar-nav nav-flex-icons ml-auto">
+          <!-- Dropdown -->
+          <li class="nav-item">
+            <a class="nav-link waves-effect" href="mailto:quemsaurose@gmail.com"><i class="fas fa-envelope"></i> <span
+                class="clearfix d-none d-sm-inline-block">Mail us</span></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle waves-effect" href="#" id="userDropdown" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false">
+              <i class="fas fa-user"></i> <span class="clearfix d-none d-sm-inline-block">Profile</span>
+            </a>
+            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="userDropdown">
+              <a class="dropdown-item" href="login.html">Log in</a>
+            </div>
+          </li>
+        </ul>
+        <!-- Navbar links -->
+      </div>
+    </nav>
+    <!-- Navbar -->
+  </header>
+  <!-- Main Navigation -->
+  <!-- Main layout -->
+  <main>
+    <div class="container-fluid">
+      <section class="mb-5 mt-5">
+        <div class="row">
+          <div class="col-xl-5 col-lg-6 col-md-8 col-sm-8 mx-auto mt-5">
+            <!-- Form with header -->
+            <div class="card-body">
+              <!-- Header -->
+              <div class="form-header blue-gradient">
+                <h3 class="font-weight-500 my-2 py-1"><i class="fas fa-user"></i> Create an account:</h3>
+              </div>
+              <!-- Body -->
+              <!-- Body -->
+              <div class="md-form">
+                <i class="fas fa-envelope prefix blue-text"></i>
+                <input type="text" id="1-1" class="form-control">
+                <label for="1-1">Your email</label>
+              </div>
+              <div class="md-form">
+                <i class="fas fa-sign-in-alt prefix blue-text"></i>
+                <input type="text" id="2-2" class="form-control">
+                <label for="2-2">Login</label>
+              </div>
+              <div class="md-form">
+                <i class="fas fa-user prefix blue-text"></i>
+                <input type="text" id="3-3" class="form-control">
+                <label for="3-3">Your name</label>
+              </div>
+              <div class="md-form">
+                <i class="fas fa-unlock prefix blue-text"></i>
+                <input type="password" id="4-4" class="form-control">
+                <label for="4-4">Your password</label>
+              </div>
+              <div class="md-form">
+                <i class="fas fa-lock prefix blue-text"></i>
+                <input type="password" id="5-5" class="form-control">
+                <label for="5-5">Confirm password</label>
+              </div>
+              <div class="text-center">
+                <button class="btn blue-gradient btn-lg"><a href="verifyemail.html" class="text-white">Register</a></button>
+                <hr class="mt-4">
+              <h5>Already have an account? <a href="login.html">Log in</a></h5>
+              </div>
+            </div>
+            <!-- Form with header -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <!-- Main layout -->
+  <!-- Footer -->
+  <footer class="page-footer pt-0 mt-5 blue-gradient-rgba">
+    <!-- Copyright -->
+    <div class="footer-copyright py-3 text-right">
+      <div class="container-fluid">
+        Copyright © 2019<a href="https://github.com/quemsah" target="_blank"> Movies App </a>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer -->
+  <!-- SCRIPTS -->
+  <!-- JQuery -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <!-- Bootstrap tooltips -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.4/umd/popper.min.js">
+  </script>
+  <!-- Bootstrap core JavaScript -->
+  <script type="text/javascript"
+    src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.3.1/js/bootstrap.min.js"></script>
+  <!-- MDB core JavaScript -->
+  <script type="text/javascript" src="../js/mdb.min.js"></script>
+  <!-- Darkmode -->
+  <script type="text/javascript" src="../js/darkmode.js"></script>
+  <!-- Initializations -->
+  <script>
+    // SideNav Initialization
+    $(".button-collapse").sideNav();
+  </script>
+</body>
+
+</html>
